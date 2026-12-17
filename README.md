@@ -1,3 +1,21 @@
+# Установка зависимостей
+
+Linux/macOS:
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+```
+
+Windows PowerShell:
+
+```powershell
+python -m venv .venv
+.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+```
+
 # Task 1
 
 1) Распаковать src/lenin_pss_tomy_01-20.rar
@@ -7,9 +25,7 @@
 
 Запуск из каталога `task 2-1` / `task 2-2`.
 
-1. Создать виртуальное окружение: `python -m venv ../.venv`
-2. Установить зависимости: `../.venv/bin/python -m pip install -r requirements.txt`
-3. Подготовить референс: `../.venv/bin/python translation_evaluation.py prepare sample.txt`
+1. Подготовить референс: `../.venv/bin/python translation_evaluation.py prepare sample.txt`
 4. Перевести текст через переводчик вручную (ru -> en -> ru) и сохранить в `yandex_ru_roundtrip.txt`
 5. Сохранить перевод нейросети в `neural_ru_roundtrip.txt`
 6. Сравнить: `../.venv/bin/python translation_evaluation.py evaluate`
